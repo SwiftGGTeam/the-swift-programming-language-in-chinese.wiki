@@ -29,3 +29,7 @@ println("Hello, world")
 * 然后在客户端commit
 * 然后在网页端pull request。
 * pr了以后umbbbbb会检查以后merge
+
+
+还不会的可以参考我这篇文章：
+http://www.eoeandroid.com/blog-2-23195.html
