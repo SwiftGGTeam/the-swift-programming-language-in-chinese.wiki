@@ -5,7 +5,7 @@ Welcome to the the-swift-programming-language-in-chinese wiki!
 # 添加语法高亮的方法，无命令行操作
 
 * 下载github客户端
-* 在网页端fork　numbbbbb的项目
+* 在网页端fork numbbbbb的项目
 * 把fork过去的项目也就是你的项目在客户端clone到你的本地
 * 然后修改本地的source文件夹里的md文件。
 * 把每一块代码修改成如下格式
