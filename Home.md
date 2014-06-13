@@ -13,7 +13,7 @@ Welcome to the the-swift-programming-language-in-chinese wiki!
 ```swift
     println("Hello, world")
 ```
-&#39&#39&#39
+&#39;&#39;&#39;
 
 
 
