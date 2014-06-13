@@ -12,12 +12,11 @@ Welcome to the the-swift-programming-language-in-chinese wiki!
 
 <pre lang="no-highlight"><code>```swift
 println("Hello, world")
-```
-</code></pre>
+```</code></pre>
 
 效果如下
 ```swift
-    println("Hello, world")
+println("Hello, world")
 ```
 
 
