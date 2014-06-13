@@ -11,7 +11,7 @@ Welcome to the the-swift-programming-language-in-chinese wiki!
 * 把每一块代码修改成如下格式
 
 <pre lang="no-highlight"><code>```swift
-    println("Hello, world")
+println("Hello, world")
 ```
 </code></pre>
 
