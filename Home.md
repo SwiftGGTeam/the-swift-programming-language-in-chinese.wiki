@@ -12,7 +12,6 @@ Welcome to the the-swift-programming-language-in-chinese wiki!
 ```
 ```swift
     println("Hello, world")
-```````
 ```
 
 * 然后在客户端commit
