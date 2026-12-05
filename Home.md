@@ -1,35 +1,26 @@
-Welcome to the the-swift-programming-language-in-chinese wiki!
+# 《Swift 编程语言》中文版 Wiki
 
-暂时先写这里了啊。。。对不住啊``
+欢迎来到 SwiftGG《The Swift Programming Language》中文翻译项目。
 
-# 添加语法高亮的方法，无命令行操作
+- **在线阅读**：<https://doc.swiftgg.team/documentation/the-swift-programming-language/>
+- **当前版本**：Swift 6.4（对应官方 [swift-book `swift-6.4-fcs`](https://github.com/swiftlang/swift-book/tree/swift-6.4-fcs)）
+- **更新日志**：[翻译版更新日志](https://doc.swiftgg.team/documentation/the-swift-programming-language/changelog)
+- **旧版本（Swift 5.x 及更早）**：<https://swiftgg.gitbook.io/swift/>
+- **问题反馈**：[Issues](https://github.com/SwiftGGTeam/the-swift-programming-language-in-chinese/issues)
 
-* 下载github客户端
-* 在网页端fork numbbbbb的项目
-* 把fork过去的项目也就是你的项目在客户端clone到你的本地
-* 然后修改本地的source文件夹里的md文件。
-* 把每一块代码修改成如下格式
+## 页面
 
-<pre lang="no-highlight"><code>```swift
-println("Hello, world")
-```</code></pre>
+- [[参与翻译]]：如何提交翻译、勘误和改进
+- [[维护指南]]：同步官方新版本、发布与部署（维护者用）
 
-效果如下
-```swift
-println("Hello, world")
-```
+## 仓库结构
 
-
-
-
-
-
-
-
-* 然后在客户端commit
-* 然后在网页端pull request。
-* pr了以后umbbbbb会检查以后merge
-
-
-还不会的可以参考我这篇文章：
-http://www.eoeandroid.com/blog-2-23195.html
+| 路径 | 说明 |
+| --- | --- |
+| `TSPL.docc/GuidedTour/` | Swift 初见 |
+| `TSPL.docc/LanguageGuide/` | Swift 教程 |
+| `TSPL.docc/ReferenceManual/` | 语言参考 |
+| `TSPL.docc/RevisionHistory/RevisionHistory.md` | 官方文档修订历史（翻译） |
+| `TSPL.docc/RevisionHistory/ChangeLog.md` | 翻译版更新日志（SwiftGG 自有） |
+| `TSPL.docc/header-publish.html` | 线上站点的顶部导航栏 |
+| `.github/workflows/publish.yml` | 推送到 `main` 后自动构建并部署到 GitHub Pages |
